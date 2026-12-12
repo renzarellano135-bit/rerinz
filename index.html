@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SDIHS</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: white;
+            font-family: Georgia, serif;
+        }
+
+        /* HEADER */
+        header {
+            background: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 22px;
+            margin: 0 0 12px;
+        }
+
+        header p {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: green;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            color: blue;
+            text-decoration: none;
+            padding: 14px 18px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            background: green;
+            color: white;
+        }
+
+        /* DROPDOWN */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: blue;
+            min-width: 160px;
+            z-index: 10;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .dropdown-content a {
+            color: green;
+            padding: 12px;
+        }
+
+        .dropdown-content a:hover {
+            background: blue;
+            color: white;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            display: flex;
+            min-height: 160px;
+            padding: 10px;
+            gap: 15px;
+        }
+
+        /* SIDEBAR */
+        aside {
+            width: 110px;
+            padding: 10px;
+            background: green;
+            border: 1px solid #A8CBEA;
+            flex-shrink: 0;
+        }
+
+        aside a {
+            display: block;
+            color: blue;
+            text-decoration: none;
+            padding: 8px 4px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        aside a:hover {
+            background: green;
+            color: white;
+        }
+
+        /* MAIN CONTENT */
+        main {
+            flex: 1;
+            padding: 10px;
+            background: white;
+            color: #444;
+            font-size: 14px;
+        }
+
+        main h2 {
+            color: blue;
+            font-size: 18px;
+        }
+
+        main p {
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+        footer {
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin: 0 8px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+
+            nav ul {
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                padding: 12px 10px;
+            }
+
+            .container {
+                flex-direction: row;
+                gap: 10px;
+            }
+
+            aside {
+                width: 90px;
+            }
+
+            main {
+                padding: 5px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            header p {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SDIIHS</h1>
+
+        <p>Santa Domingo Integrated High School</p>
+
+        <p>Brgy. Santa Domingo, Santa Rosa City, Laguna</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+
+            <li>
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/personalweb.html">Home</a>
+            </li>
+
+            <li class="dropdown">
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/coming.html">Term 1</a>
+
+            <li class="dropdown">
+                <a href="#">Term 2</a>
+
+                <div class="dropdown-content">
+
+                    <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/man.html">WORKING WITH ELEMENTS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/ArellanoRenz.html">WORKING WITH ATTRIBUTES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/nexfile.html">WORKING WITH IMAGES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/aray.html">BORDER</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/FINALDOCU.html">LINKS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/FINALDOCU.html">BUTTONS</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/list.html">LIST OF ACTIVITIES</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/table.html">TABLE</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/alignment.html">ALIGNMENT</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/transition.html">TRANSITION</a>
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/animation%20wit%20gif.html">ANIMATION</a>             
+       <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/performance.html">PERFORMANCE</a>
+
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <a href="http://127.0.0.1:17840/main/0/storage/emulated/0/coming.html">Term 3</a>
+
+                </div>
+            </li>
+
+            <li>
+                <a href="https://www.facebook.com/share/1H8GwPSG2c/">About</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside>
+
+            <a onclick="loadContent('mission')">Mission</a>
+
+            <a onclick="loadContent('vision')">Vision</a>
+
+            <a onclick="loadContent('core')">Core Values</a>
+
+            <a onclick="loadContent('philo')">Philosophy</a>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main id="content">
+
+            <h2>Welcome SDIHS!</h2>
+
+            <p>Welcome to my personal website<p/>
+
+            <p>10-HALCON</p>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; Arellano
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function loadContent(page) {
+
+            let content = document.getElementById("content");
+
+            if (page === "mission") {
+
+                content.innerHTML = `
+                    <h2>Mission</h2>
+                    <p>To protect and promote the right of
+every Filipino to quality, equitable,
+culture-based, and complete basic
+education where:</p>
+
+<p>Students learn in a child-friendly,
+gender sensitive, safe and
+motivating environment</p>
+
+<p>Teachers facilitate learning and
+constantly nurture every learner
+Administrators and staff, as
+stewards of the institution,
+ensure an enabling and supportive
+environment for effective learning
+to happen</p>
+
+<p> Family, community and other
+stake holders are actively engaged
+and share responsibility for
+developing lifelong learners.</p>
+                `;
+
+            }
+
+            else if (page === "vision") {
+
+                content.innerHTML = `
+                    <h2>Vision</h2>
+                    <p>We dream of Filipinos
+who passionately love their
+country
+and whose competencies and
+values
+enable them to realize their full
+potential
+and contribute meaningfully to
+building the nation.</p>
+As a learner-centered public
+institution,
+the Department of Education
+continuously improves itself
+to better serve its stakeholders.</p>
+                `;
+
+            }
+
+            else if (page === "core") {
+
+                content.innerHTML = `
+                    <h2>Core Values</h2>
+                    <p>Maka-Diyos</p>
+                    <p>Maka-tao</p>
+                    <p>Makakalikasan</p>
+                    <p>Makabansa</p>
+                `;
+
+            }
+
+            else if (page === "philo") {
+
+                content.innerHTML = `
+                    <h2>Philosophy</h2>
+                    <p>The philosophies shape the principles that guide teaching and learning in the Philippines' education system.
+Perennialism
+Progressivism
+Reconstructionism
+Existentialism
+Pragmatism
+Rationalism
+Utilitarianism
+Empiricism</p>
+                `;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
